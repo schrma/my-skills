@@ -1,0 +1,248 @@
+{
+  "metadata": {
+    "date": "2026-03-18T19:42:06.859650",
+    "topics": [
+      "Obsidian",
+      "Obsidian tutorial",
+      "Obsidian vault",
+      "Obsidian plugins",
+      "Obsidian workflow",
+      "Knowledge management Obsidian"
+    ],
+    "platforms": [
+      "youtube",
+      "x",
+      "linkedin"
+    ],
+    "category": "obsidian-trends",
+    "max_results": 10
+  },
+  "x_com": [
+    {
+      "platform": "x.com",
+      "topic": "Obsidian",
+      "query": "site:x.com Obsidian latest 2026",
+      "source_url": "https://x.com/search?q=site%3Ax.com+Obsidian",
+      "results_count": 0,
+      "status": "pending",
+      "note": "Use Agent Zero search_engine tool to execute actual search"
+    },
+    {
+      "platform": "x.com",
+      "topic": "Obsidian tutorial",
+      "query": "site:x.com Obsidian tutorial latest 2026",
+      "source_url": "https://x.com/search?q=site%3Ax.com+Obsidian+tutorial",
+      "results_count": 0,
+      "status": "pending",
+      "note": "Use Agent Zero search_engine tool to execute actual search"
+    },
+    {
+      "platform": "x.com",
+      "topic": "Obsidian vault",
+      "query": "site:x.com Obsidian vault latest 2026",
+      "source_url": "https://x.com/search?q=site%3Ax.com+Obsidian+vault",
+      "results_count": 0,
+      "status": "pending",
+      "note": "Use Agent Zero search_engine tool to execute actual search"
+    },
+    {
+      "platform": "x.com",
+      "topic": "Obsidian plugins",
+      "query": "site:x.com Obsidian plugins latest 2026",
+      "source_url": "https://x.com/search?q=site%3Ax.com+Obsidian+plugins",
+      "results_count": 0,
+      "status": "pending",
+      "note": "Use Agent Zero search_engine tool to execute actual search"
+    },
+    {
+      "platform": "x.com",
+      "topic": "Obsidian workflow",
+      "query": "site:x.com Obsidian workflow latest 2026",
+      "source_url": "https://x.com/search?q=site%3Ax.com+Obsidian+workflow",
+      "results_count": 0,
+      "status": "pending",
+      "note": "Use Agent Zero search_engine tool to execute actual search"
+    },
+    {
+      "platform": "x.com",
+      "topic": "Knowledge management Obsidian",
+      "query": "site:x.com Knowledge management Obsidian latest 2026",
+      "source_url": "https://x.com/search?q=site%3Ax.com+Knowledge+management+Obsidian",
+      "results_count": 0,
+      "status": "pending",
+      "note": "Use Agent Zero search_engine tool to execute actual search"
+    }
+  ],
+  "linkedin": [
+    {
+      "platform": "linkedin",
+      "topic": "Obsidian 2026",
+      "query": "site:linkedin.com Obsidian 2026",
+      "source_url": "https://www.linkedin.com/search/results/content/?keywords=site%3Alinkedin.com+Obsidian+2026",
+      "results_count": 0,
+      "status": "pending",
+      "note": "Use Agent Zero search_engine tool to execute actual search"
+    },
+    {
+      "platform": "linkedin",
+      "topic": "Obsidian tutorial 2026",
+      "query": "site:linkedin.com Obsidian tutorial 2026",
+      "source_url": "https://www.linkedin.com/search/results/content/?keywords=site%3Alinkedin.com+Obsidian+tutorial+2026",
+      "results_count": 0,
+      "status": "pending",
+      "note": "Use Agent Zero search_engine tool to execute actual search"
+    },
+    {
+      "platform": "linkedin",
+      "topic": "Obsidian vault 2026",
+      "query": "site:linkedin.com Obsidian vault 2026",
+      "source_url": "https://www.linkedin.com/search/results/content/?keywords=site%3Alinkedin.com+Obsidian+vault+2026",
+      "results_count": 0,
+      "status": "pending",
+      "note": "Use Agent Zero search_engine tool to execute actual search"
+    },
+    {
+      "platform": "linkedin",
+      "topic": "Obsidian plugins 2026",
+      "query": "site:linkedin.com Obsidian plugins 2026",
+      "source_url": "https://www.linkedin.com/search/results/content/?keywords=site%3Alinkedin.com+Obsidian+plugins+2026",
+      "results_count": 0,
+      "status": "pending",
+      "note": "Use Agent Zero search_engine tool to execute actual search"
+    },
+    {
+      "platform": "linkedin",
+      "topic": "Obsidian workflow 2026",
+      "query": "site:linkedin.com Obsidian workflow 2026",
+      "source_url": "https://www.linkedin.com/search/results/content/?keywords=site%3Alinkedin.com+Obsidian+workflow+2026",
+      "results_count": 0,
+      "status": "pending",
+      "note": "Use Agent Zero search_engine tool to execute actual search"
+    },
+    {
+      "platform": "linkedin",
+      "topic": "Knowledge management Obsidian 2026",
+      "query": "site:linkedin.com Knowledge management Obsidian 2026",
+      "source_url": "https://www.linkedin.com/search/results/content/?keywords=site%3Alinkedin.com+Knowledge+management+Obsidian+2026",
+      "results_count": 0,
+      "status": "pending",
+      "note": "Use Agent Zero search_engine tool to execute actual search"
+    }
+  ],
+  "youtube": [
+    {
+      "platform": "youtube",
+      "query": "Obsidian",
+      "status": "pending_api_execution",
+      "api_endpoint": "https://www.googleapis.com/youtube/v3/search",
+      "quota_cost": 100,
+      "instructions": "Execute actual YouTube API call to retrieve results",
+      "example_output": {
+        "video_id": "dQw4w9WgXcQ",
+        "title": "Example Video Title",
+        "channel": "Example Channel",
+        "views": 1000000,
+        "likes": 50000,
+        "comments": 10000,
+        "upload_date": "2026-03-15T10:30:00Z",
+        "duration": "PT15M23S",
+        "description": "Video description here..."
+      }
+    },
+    {
+      "platform": "youtube",
+      "query": "Obsidian tutorial",
+      "status": "pending_api_execution",
+      "api_endpoint": "https://www.googleapis.com/youtube/v3/search",
+      "quota_cost": 100,
+      "instructions": "Execute actual YouTube API call to retrieve results",
+      "example_output": {
+        "video_id": "dQw4w9WgXcQ",
+        "title": "Example Video Title",
+        "channel": "Example Channel",
+        "views": 1000000,
+        "likes": 50000,
+        "comments": 10000,
+        "upload_date": "2026-03-15T10:30:00Z",
+        "duration": "PT15M23S",
+        "description": "Video description here..."
+      }
+    },
+    {
+      "platform": "youtube",
+      "query": "Obsidian vault",
+      "status": "pending_api_execution",
+      "api_endpoint": "https://www.googleapis.com/youtube/v3/search",
+      "quota_cost": 100,
+      "instructions": "Execute actual YouTube API call to retrieve results",
+      "example_output": {
+        "video_id": "dQw4w9WgXcQ",
+        "title": "Example Video Title",
+        "channel": "Example Channel",
+        "views": 1000000,
+        "likes": 50000,
+        "comments": 10000,
+        "upload_date": "2026-03-15T10:30:00Z",
+        "duration": "PT15M23S",
+        "description": "Video description here..."
+      }
+    },
+    {
+      "platform": "youtube",
+      "query": "Obsidian plugins",
+      "status": "pending_api_execution",
+      "api_endpoint": "https://www.googleapis.com/youtube/v3/search",
+      "quota_cost": 100,
+      "instructions": "Execute actual YouTube API call to retrieve results",
+      "example_output": {
+        "video_id": "dQw4w9WgXcQ",
+        "title": "Example Video Title",
+        "channel": "Example Channel",
+        "views": 1000000,
+        "likes": 50000,
+        "comments": 10000,
+        "upload_date": "2026-03-15T10:30:00Z",
+        "duration": "PT15M23S",
+        "description": "Video description here..."
+      }
+    },
+    {
+      "platform": "youtube",
+      "query": "Obsidian workflow",
+      "status": "pending_api_execution",
+      "api_endpoint": "https://www.googleapis.com/youtube/v3/search",
+      "quota_cost": 100,
+      "instructions": "Execute actual YouTube API call to retrieve results",
+      "example_output": {
+        "video_id": "dQw4w9WgXcQ",
+        "title": "Example Video Title",
+        "channel": "Example Channel",
+        "views": 1000000,
+        "likes": 50000,
+        "comments": 10000,
+        "upload_date": "2026-03-15T10:30:00Z",
+        "duration": "PT15M23S",
+        "description": "Video description here..."
+      }
+    },
+    {
+      "platform": "youtube",
+      "query": "Knowledge management Obsidian",
+      "status": "pending_api_execution",
+      "api_endpoint": "https://www.googleapis.com/youtube/v3/search",
+      "quota_cost": 100,
+      "instructions": "Execute actual YouTube API call to retrieve results",
+      "example_output": {
+        "video_id": "dQw4w9WgXcQ",
+        "title": "Example Video Title",
+        "channel": "Example Channel",
+        "views": 1000000,
+        "likes": 50000,
+        "comments": 10000,
+        "upload_date": "2026-03-15T10:30:00Z",
+        "duration": "PT15M23S",
+        "description": "Video description here..."
+      }
+    }
+  ]
+}

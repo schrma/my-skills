@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "name": "Multi-Platform Research Skill",
+    "version": "1.0.0",
+    "author": "Agent Zero",
+    "description": "Research tool for gathering trends from X.com, LinkedIn, and YouTube"
+  },
+  "youtube_api_key": "",
+  "default_max_results": 10,
+  "default_days_back": 7,
+  "output_directory": "./research",
+  "platforms": {
+    "x_com": {
+      "enabled": true,
+      "method": "search_engine",
+      "search_template": "site:x.com {topic} latest 2026"
+    },
+    "linkedin": {
+      "enabled": true,
+      "method": "search_engine",
+      "search_template": "site:linkedin.com {topic} 2026"
+    },
+    "youtube": {
+      "enabled": true,
+      "method": "api",
+      "quota_per_search": 100,
+      "quota_per_operation": 1,
+      "daily_quota": 10000
+    }
+  },
+  "default_topics": [
+    "homeserver",
+    "obsidian",
+    "opensource AI"
+  ],
+  "cache_enabled": true,
+  "cache_duration_hours": 24
+}
